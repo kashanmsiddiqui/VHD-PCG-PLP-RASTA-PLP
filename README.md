@@ -28,5 +28,4 @@ Biomedical Signal Processing and Control (under peer review), 2026.
 Siddiqui, Muhammad Kashan. (2026).
 VHD-PCG-PLP-RASTA-PLP (Version 1.0.0)
 [Computer software]. Zenodo.
-
-DOI: [To be added after Zenodo archiving]
+DOI: https://doi.org/10.5281/zenodo.25652588
